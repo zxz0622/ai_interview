@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+chromadb
+streamlit
+python-dotenv
+tiktoken
+unstructured
+markdown
+gitpython
+ark-python-sdk
+sentence-transformers
+
